@@ -1,0 +1,7 @@
+data/*.db*
+data/uploads/
+node_modules
+.next
+.env*
+*.tsbuildinfo
+AGENTS.md
